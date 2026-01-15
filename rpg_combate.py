@@ -40,7 +40,7 @@ class Enemigo:
         print(f"{self.nombre} ataca y hace {self.ataque} de daño")
 
 
-# ------------------ PROGRAMA PRINCIPAL ------------------
+# MAIN
 
 jugador = Jugador("Héroe", 100, 20)
 enemigo = Enemigo("Goblin", 60, 15)
